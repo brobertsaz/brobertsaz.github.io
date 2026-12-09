@@ -1,0 +1,15 @@
+<svg width="1200" height="630" viewBox="0 0 1200 630" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Veteran Family Binder">
+  <rect width="1200" height="630" fill="#1F3A5F"/>
+  <rect x="0" y="570" width="1200" height="60" fill="#F2B27A"/>
+  <g transform="translate(110 155) scale(0.62)">
+    <rect width="512" height="512" rx="112" fill="#F6F5F1"/>
+    <defs><clipPath id="c"><path d="M136 112h240v216L256 412 136 328z"/></clipPath></defs>
+    <path d="M136 112h240v216L256 412 136 328z" fill="#1F3A5F" stroke="#1F3A5F" stroke-width="28" stroke-linejoin="round"/>
+    <g clip-path="url(#c)"><path d="M120 250l136 82 136-82v46L256 378 120 296z" fill="#F2B27A"/></g>
+    <path d="M256 132L271.28 174.97L316.87 176.22L280.73 204.03L293.62 247.78L256 222L218.38 247.78L231.27 204.03L195.13 176.22L240.72 174.97Z" fill="#F6F5F1"/>
+  </g>
+  <text x="490" y="270" fill="#F6F5F1" font-family="Georgia, 'Source Serif 4', serif" font-size="64" font-weight="700">Veteran Family</text>
+  <text x="490" y="345" fill="#F6F5F1" font-family="Georgia, 'Source Serif 4', serif" font-size="64" font-weight="700">Binder</text>
+  <text x="492" y="410" fill="#C9D6E6" font-family="Inter, Helvetica, Arial, sans-serif" font-size="28">Where everything is, and what to do next.</text>
+  <text x="492" y="455" fill="#F2B27A" font-family="Inter, Helvetica, Arial, sans-serif" font-size="24" font-weight="600">veteranfamilybinder.com</text>
+</svg>
